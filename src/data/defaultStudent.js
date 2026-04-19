@@ -1,9 +1,9 @@
 const defaultStudent = {
-  name: "Ravi Kumar",
-  age: 21,
+  name: "G Dhanalaxmi",
+  age: 18,
   course: "B.Tech Computer Science",
-  email: "ravi@example.com",
-  address: "Vijayawada, Andhra Pradesh"
+  email: "25wh5a0533@bvrithyderabad.edu.in",
+  address: "Hyderabad, Telangana"
 };
 
 export default defaultStudent;

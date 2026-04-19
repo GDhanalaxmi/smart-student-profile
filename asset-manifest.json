@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smart-student-profile/static/css/main.5f127524.css",
+    "main.js": "/smart-student-profile/static/js/main.85176ef9.js",
+    "static/js/453.29bdc582.chunk.js": "/smart-student-profile/static/js/453.29bdc582.chunk.js",
+    "index.html": "/smart-student-profile/index.html",
+    "main.5f127524.css.map": "/smart-student-profile/static/css/main.5f127524.css.map",
+    "main.85176ef9.js.map": "/smart-student-profile/static/js/main.85176ef9.js.map",
+    "453.29bdc582.chunk.js.map": "/smart-student-profile/static/js/453.29bdc582.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f127524.css",
+    "static/js/main.85176ef9.js"
+  ]
+}
